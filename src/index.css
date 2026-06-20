@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Marcellus&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+@theme {
+  --font-sans: "Cormorant Garamond", "Marcellus", Georgia, Cambria, serif;
+  --font-serif: "Cinzel", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-saffron-50: #fffaf0;
+  --color-saffron-100: #feebc8;
+  --color-saffron-500: #dd6b20;
+  --color-saffron-600: #c05621;
+
+  --animate-marquee: marquee 35s linear infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+/* Print specific styles for printing official compliance receipts neatly */
+
+/* Google Translate Overrides */
+iframe.goog-te-banner-frame { display: none !important; }
+iframe.goog-te-menu-frame { display: none !important; }
+.skiptranslate > iframe.skiptranslate { display: none !important; visibility: hidden !important; }
+.VIpgJd-ZVi9od-ORHb-OEVmcd { display: none !important; }
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
+body { top: 0px !important; }
+.goog-tooltip { display: none !important; }
+.goog-tooltip:hover { display: none !important; }
+.goog-text-highlight { background-color: transparent !important; border: none !important; box-shadow: none !important; }
+#google_translate_element_hidden { 
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  z-index: -999;
+  pointer-events: none;
+}
+
+/* Custom Navigation Menu and Submenu styling rules */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu > li {
+  position: relative;
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Premium Navigation Custom Classes */
+.nav-floating-island {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(255, 253, 246, 0.8); /* Divine Ivory Tinted */
+  border: 1px solid rgba(217, 119, 6, 0.15); /* Soft gold/amber border */
+  box-shadow: 0 8px 32px 0 rgba(120, 53, 4, 0.04);
+}
+
+.nav-floating-island-scrolled {
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  background: rgba(255, 254, 250, 0.95);
+  border: 1px solid rgba(217, 119, 6, 0.25); /* Thinner gold border gets denser */
+  box-shadow: 0 10px 40px -10px rgba(120, 53, 4, 0.1);
+}
+
+.gold-glow-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gold-glow-hover:hover {
+  text-shadow: 0 0 8px rgba(217, 119, 6, 0.3);
+}
+
+.submenu-dashboard {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.99);
+  border: 1px solid rgba(217, 119, 6, 0.2);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable_receipt_visual, #printable_receipt_visual * {
+    visibility: visible;
+  }
+  #printable_receipt_visual {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    background: white;
+  }
+}
+

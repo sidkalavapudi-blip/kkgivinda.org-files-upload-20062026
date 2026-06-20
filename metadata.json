@@ -1,0 +1,9 @@
+{
+  "name": "Kalavapudi Krishnamacharyulu Memorial Charitable and Dharma Trust",
+  "description": "Official website of the Kalavapudi Krishnamacharyulu Memorial Charitable and Dharma Trust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "version": "1.0.0"
+}
